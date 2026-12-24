@@ -804,9 +804,20 @@ Banner Style
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;
-  padding-top: 200px;
-  padding-bottom: 240px;
+  padding-top: 100px;
   background-color: #2a2a2a;
+  /* Fill the first screen; svh accounts for mobile browser toolbars */
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+}
+
+/* Wide screens crop more of the image; keep the waterfront in view */
+@media (min-width: 1600px) {
+  .main-banner {
+    background-position: center 85%;
+  }
 }
 
 .main-banner h6 {
@@ -847,7 +858,7 @@ Banner Style
 }
 
 .main-banner .owl-banner {
-  margin-top: -40px;
+  margin-top: 0;
 }
 
 .main-banner .owl-nav {
@@ -888,8 +899,9 @@ Banner Style
 .main-banner .item img {
   border-bottom-right-radius: 20px;
   border-bottom-left-radius: 20px;
-  max-width: 500px;
+  max-width: 440px;
   height: auto;
+  margin-left: auto;
 }
 
 /* 
