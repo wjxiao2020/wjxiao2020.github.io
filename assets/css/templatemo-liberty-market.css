@@ -802,7 +802,7 @@ Banner Style
 .main-banner {
   background-image: url(../images/banner-bg.jpg);
   background-repeat: no-repeat;
-  background-position: center center;
+  background-position: left center;
   background-size: cover;
   padding-top: 100px;
   background-color: #2a2a2a;
@@ -816,7 +816,7 @@ Banner Style
 /* Wide screens crop more of the image; keep the waterfront in view */
 @media (min-width: 1600px) {
   .main-banner {
-    background-position: center 85%;
+    background-position: left 85%;
   }
 }
 
